@@ -1,0 +1,89 @@
+/* Fuente global */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif; /* Fuente moderna */
+  background-color: #f4f9ff; /* azul muy claro */
+  color: #1a2a3a; /* azul oscuro para textos */
+}
+
+/* Barra de navegación */
+nav {
+  background-color: #0066cc; /* azul fuerte */
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+/* Links de navegación */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Botón de logout en nav */
+nav button {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav button:hover {
+  text-decoration: underline;
+}
+
+/* Formularios */
+form {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 4px rgba(0,102,204,0.4);
+}
+
+/* Botones generales */
+button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 0.2rem;
+}
+
+button:hover {
+  background-color: #004c99;
+}
+
+/* Mensajes */
+p {
+  text-align: center;
+}

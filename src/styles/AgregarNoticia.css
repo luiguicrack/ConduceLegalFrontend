@@ -1,0 +1,182 @@
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.gestion-container {
+    max-width: 850px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    transition: all 0.3s ease;
+}
+
+/* ======== ENCABEZADO ======== */
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #e6ecf2;
+    padding-bottom: 10px;
+}
+
+.gestion-title {
+    color: #002b5c;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* ======== BOTÓN VOLVER ======== */
+.btn-volver {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f1f5f9;
+    border: none;
+    color: #1e293b;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+    .btn-volver svg {
+        font-size: 16px;
+    }
+
+    .btn-volver:hover {
+        background-color: #e2e8f0;
+        transform: translateY(-2px);
+    }
+
+/* ======== FORMULARIO ======== */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+    .formulario label {
+        font-weight: 600;
+        color: #334155;
+        font-size: 15px;
+    }
+
+    .formulario input,
+    .formulario textarea,
+    .formulario select {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1.5px solid #d1d5db;
+        border-radius: 10px;
+        font-size: 15px;
+        outline: none;
+        background-color: #f9fafb;
+        transition: all 0.3s ease;
+    }
+
+        .formulario input:focus,
+        .formulario textarea:focus,
+        .formulario select:focus {
+            border-color: #0077cc;
+            box-shadow: 0 0 8px rgba(0, 119, 204, 0.2);
+            background-color: #fff;
+        }
+
+    .formulario textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+/* ======== BOTONES ======== */
+.botones-form {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+/* Botón principal */
+.btn-primary {
+    background-color: #0077cc;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 119, 204, 0.25);
+}
+
+    .btn-primary:hover {
+        background-color: #005fa3;
+        transform: translateY(-2px);
+    }
+
+/* Botón secundario */
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+    .btn-secondary:hover {
+        background-color: #cbd5e1;
+        transform: translateY(-2px);
+    }
+
+/* ======== ALERTAS ======== */
+.alert {
+    text-align: center;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 15px;
+    animation: fadeIn 0.4s ease;
+}
+
+    .alert.success {
+        background-color: #e6f9ec;
+        color: #0a5d1c;
+        border: 1px solid #a3e4b3;
+    }
+
+    .alert.error {
+        background-color: #ffe6e6;
+        color: #a10000;
+        border: 1px solid #ffb3b3;
+    }
+
+/* ======== ANIMACIONES ======== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+

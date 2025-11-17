@@ -1,0 +1,143 @@
+.reporte-wrapper {
+    background-color: #eef3f9;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.factura-container {
+    width: 820px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 50px 60px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+}
+
+.factura-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.factura-logo img {
+    width: 200px;
+}
+
+.factura-info {
+    text-align: right;
+}
+
+    .factura-info h1 {
+        color: #0f52ba; /* Azul más vivo */
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+.factura-descripcion {
+    font-style: italic;
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.separador {
+    margin: 25px 0;
+    border: 1px solid #d1d5db;
+}
+
+.tabla-consejos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+    .tabla-consejos th,
+    .tabla-consejos td {
+        border: 1px solid #e2e8f0;
+        padding: 10px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .tabla-consejos th {
+        background-color: #2563eb; /* Azul brillante */
+        color: white;
+        text-transform: uppercase;
+        font-weight: 600;
+    }
+
+    .tabla-consejos tr:nth-child(even) {
+        background-color: #f1f5f9;
+    }
+
+.pie-factura {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* BOTONES */
+.botones-accion {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-pdf,
+.btn-volver {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-pdf {
+    background-color: #2563eb;
+    color: white;
+}
+
+    .btn-pdf:hover {
+        background-color: #1e40af;
+    }
+
+.btn-volver {
+    background-color: #cbd5e1;
+    color: #1e293b;
+}
+
+    .btn-volver:hover {
+        background-color: #94a3b8;
+    }
+.paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+    .paginacion button {
+        background-color: #0b57d0;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 8px 12px;
+        cursor: pointer;
+    }
+
+        .paginacion button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+
+    .paginacion span {
+        font-weight: bold;
+        color: #333;
+    }
+

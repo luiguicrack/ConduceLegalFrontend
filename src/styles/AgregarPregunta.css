@@ -1,0 +1,111 @@
+/* ==== Contenedor general ==== */
+.agregar-contenedor {
+    background: #ffffff;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 35px 45px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+    .agregar-contenedor h2 {
+        font-size: 1.8rem;
+        color: #0b3d91;
+        margin-bottom: 25px;
+        border-bottom: 3px solid #0b3d91;
+        display: inline-block;
+        padding-bottom: 6px;
+    }
+
+/* ==== Formulario ==== */
+.agregar-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+    .agregar-formulario label {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 6px;
+    }
+
+    .agregar-formulario input,
+    .agregar-formulario textarea {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1.5px solid #ccc;
+        border-radius: 10px;
+        font-size: 1rem;
+        transition: border-color 0.2s ease-in-out, box-shadow 0.2s;
+    }
+
+        .agregar-formulario input:focus,
+        .agregar-formulario textarea:focus {
+            border-color: #0b3d91;
+            box-shadow: 0 0 6px rgba(11, 61, 145, 0.3);
+            outline: none;
+        }
+
+/* ==== Botones ==== */
+.btn-guardar {
+    background: #0b3d91;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+    .btn-guardar:hover {
+        background: #093273;
+    }
+
+.btn-volver {
+    background: #e0e0e0;
+    color: #333;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+    .btn-volver:hover {
+        background: #c8c8c8;
+    }
+
+/* ==== Mensaje de alerta ==== */
+.mensaje {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #0b3d91;
+    background: #eaf1ff;
+    border-left: 5px solid #0b3d91;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+/* ==== Adaptación móvil ==== */
+@media (max-width: 600px) {
+    .agregar-contenedor {
+        padding: 25px;
+        margin: 20px;
+    }
+
+        .agregar-contenedor h2 {
+            font-size: 1.5rem;
+        }
+
+    .btn-guardar,
+    .btn-volver {
+        width: 100%;
+    }
+}

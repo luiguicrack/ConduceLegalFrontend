@@ -1,0 +1,226 @@
+﻿.gestion-normas-container {
+    padding: 30px;
+    background: linear-gradient(135deg, #eef2f6, #f9fafb);
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== ENCABEZADO ===== */
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.gestion-title {
+    color: #003366;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+/* ===== BOTÓN VOLVER ===== */
+.btn-volver {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+    .btn-volver:hover {
+        background-color: #5a6268;
+        transform: scale(1.05);
+    }
+
+/* ===== BOTÓN AGREGAR ===== */
+.btn-agregar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .btn-agregar:hover {
+        background-color: #0056b3;
+        transform: scale(1.05);
+    }
+
+/* ===== BÚSQUEDA ===== */
+.search-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #f8f9fa;
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.search-input {
+    width: 300px;
+    padding: 10px 14px;
+    border: 1.5px solid #007bff;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+    .search-input:focus {
+        outline: none;
+        border-color: #0056b3;
+        box-shadow: 0 0 6px rgba(0, 91, 187, 0.3);
+    }
+
+.search-button,
+.reset-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .search-button:hover,
+    .reset-button:hover {
+        background-color: #0056b3;
+        transform: translateY(-2px);
+    }
+
+.reset-button {
+    background-color: #6c757d;
+}
+
+    .reset-button:hover {
+        background-color: #5a6268;
+    }
+
+/* ===== TABLA ===== */
+.tabla-normas {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+    .tabla-normas th {
+        background-color: #007bff;
+        color: white;
+        padding: 12px;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    .tabla-normas td {
+        border-bottom: 1px solid #eee;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .tabla-normas tr:hover {
+        background-color: #f8f9fa;
+    }
+
+/* ===== BOTONES DE ACCIÓN ===== */
+.btn-editar,
+.btn-eliminar,
+.btn-guardar,
+.btn-cancelar {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-editar {
+    background-color: #ffc107;
+    color: #000;
+}
+
+    .btn-editar:hover {
+        background-color: #e0a800;
+        transform: scale(1.05);
+    }
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+    .btn-eliminar:hover {
+        background-color: #b02a37;
+        transform: scale(1.05);
+    }
+
+.btn-guardar {
+    background-color: #28a745;
+    color: #fff;
+}
+
+    .btn-guardar:hover {
+        background-color: #218838;
+        transform: scale(1.05);
+    }
+
+.btn-cancelar {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+    .btn-cancelar:hover {
+        background-color: #5a6268;
+        transform: scale(1.05);
+    }
+
+/* ===== MENSAJE ===== */
+.alert {
+    background-color: #ffe5e5;
+    color: #660000;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-section {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+}

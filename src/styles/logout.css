@@ -1,0 +1,144 @@
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.logout-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+/* ======== TARJETA DE CONFIRMACIÓN ======== */
+.logout-card {
+    background: #ffffff;
+    padding: 2.5rem 2rem;
+    border-radius: 18px;
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .logout-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+    }
+
+/* ======== ÍCONO ======== */
+.logout-icon {
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    color: #2563eb;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* ======== TITULO Y TEXTO ======== */
+.logout-card h2 {
+    margin-bottom: 0.75rem;
+    color: #1e3a8a;
+    font-weight: 600;
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+}
+
+.logout-card p {
+    margin-bottom: 1.8rem;
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* ======== BOTONES ======== */
+.logout-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Botón de Cierre de Sesión (rojo) */
+.btn-danger {
+    background: linear-gradient(90deg, #ef4444, #dc2626);
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(239, 68, 68, 0.3);
+}
+
+    .btn-danger:hover {
+        background: linear-gradient(90deg, #dc2626, #b91c1c);
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(185, 28, 28, 0.4);
+    }
+
+/* Botón de Cancelar (gris/azul) */
+.btn-secondary {
+    background: linear-gradient(90deg, #f1f5f9, #e2e8f0);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+    .btn-secondary:hover {
+        background: #e2e8f0;
+        transform: scale(1.05);
+        box-shadow: 0 3px 10px rgba(51, 65, 85, 0.15);
+    }
+
+/* ======== ANIMACIONES ======== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.85;
+    }
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 480px) {
+    .logout-card {
+        padding: 2rem 1.5rem;
+    }
+
+        .logout-card h2 {
+            font-size: 1.4rem;
+        }
+
+        .logout-card p {
+            font-size: 0.9rem;
+        }
+
+    .btn-danger,
+    .btn-secondary {
+        width: 100%;
+    }
+}

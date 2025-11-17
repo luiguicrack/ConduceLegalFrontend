@@ -1,0 +1,108 @@
+.gestion-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.btn-volver {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .btn-volver:hover {
+        background-color: #5a6268;
+    }
+
+.busqueda-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.input-busqueda {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+}
+
+.btn-buscar, .btn-listar {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    .btn-buscar:hover, .btn-listar:hover {
+        background-color: #0056b3;
+    }
+
+.usuarios-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+    .usuarios-tabla th {
+        background-color: #007bff;
+        color: white;
+        padding: 10px;
+    }
+
+    .usuarios-tabla td {
+        border-bottom: 1px solid #ddd;
+        padding: 10px;
+    }
+
+.btn-editar {
+    background-color: #ffc107;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.btn-guardar {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-cancelar {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+

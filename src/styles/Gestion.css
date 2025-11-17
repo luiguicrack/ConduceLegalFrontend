@@ -1,0 +1,162 @@
+﻿/* ======== CONTENEDOR PRINCIPAL ======== */
+.gestion-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e6edf8 0%, #f9fbfd 100%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+/* ======== TARJETA PRINCIPAL ======== */
+.gestion-card {
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    padding: 50px 45px;
+    text-align: center;
+    width: 420px;
+    max-width: 90vw;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+    .gestion-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 50px rgba(0, 0, 0, 0.1);
+    }
+
+/* ======== TÍTULOS ======== */
+.gestion-title {
+    color: #002855;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.gestion-subtitle {
+    color: #5f6b7a;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* ======== BOTONES ======== */
+.gestion-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ======== BOTONES BASE ======== */
+.gestion-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    color: #fff;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+    /* Efecto de brillo al hover */
+    .gestion-btn::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.25);
+        transform: skewX(-20deg);
+        transition: left 0.5s ease;
+    }
+
+    .gestion-btn:hover::after {
+        left: 130%;
+    }
+
+    .gestion-btn:hover {
+        transform: translateY(-3px) scale(1.03);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+/* ======== COLORES DE BOTONES ======== */
+.gestion-usuarios {
+    background: linear-gradient(135deg, #007bff, #0056d6);
+}
+
+.gestion-consejos {
+    background: linear-gradient(135deg, #28a745, #20c997);
+}
+
+/* 🔹 Nuevo estilo para Reporte de Consejos */
+.gestion-reporte {
+    background: linear-gradient(135deg, #ff4d4d, #d63031);
+}
+
+.gestion-normas {
+    background: linear-gradient(135deg, #ffc107, #ffb300);
+    color: #212529;
+}
+
+.gestion-noticias {
+    background: linear-gradient(135deg, #17a2b8, #0dcaf0);
+}
+
+.gestion-preguntas {
+    background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
+
+.gestion-reporte {
+    background: linear-gradient(135deg, #ff4d4d, #d63031);
+}
+
+.gestion-volver {
+    background: linear-gradient(135deg, #64748b, #334155);
+}
+
+/* ======== EFECTOS DE HOVER ======== */
+.gestion-btn:hover {
+    transform: translateY(-2px) scale(1.04);
+    filter: brightness(1.05);
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 600px) {
+    .gestion-card {
+        padding: 35px 25px;
+    }
+
+    .gestion-title {
+        font-size: 22px;
+    }
+
+    .gestion-btn {
+        font-size: 14px;
+        padding: 12px 14px;
+    }
+}
+
+/* ======== ANIMACIÓN ======== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

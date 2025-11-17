@@ -1,0 +1,176 @@
+﻿/* 🔧 Reset general */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 🎯 Contenedor principal */
+.formulario-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    transition: box-shadow 0.3s ease;
+}
+
+    .formulario-container:hover {
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+    }
+
+/* 🔹 Sección superior */
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 12px;
+}
+
+.gestion-title {
+    color: #003366;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* 🔙 Botón de volver */
+.btn-volver {
+    background-color: #f3f4f6;
+    border: 1px solid #d1d5db;
+    color: #374151;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.25s ease;
+}
+
+    .btn-volver:hover {
+        background-color: #e5e7eb;
+        transform: translateY(-2px);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+/* 🧾 Formulario */
+.form-agregar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+    .form-agregar label {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+    }
+
+    .form-agregar input,
+    .form-agregar textarea,
+    .form-agregar select {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 10px;
+        font-size: 15px;
+        background-color: #fafafa;
+        transition: all 0.2s ease;
+    }
+
+        .form-agregar input:focus,
+        .form-agregar textarea:focus,
+        .form-agregar select:focus {
+            border-color: #0077cc;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.15);
+            outline: none;
+        }
+
+    .form-agregar textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+/* 💾 Botón principal */
+.btn-agregar {
+    background: linear-gradient(135deg, #0077cc, #005fa3);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-end;
+    transition: all 0.25s ease;
+}
+
+    .btn-agregar:hover {
+        background: linear-gradient(135deg, #005fa3, #004a80);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(0, 102, 204, 0.25);
+    }
+
+/* ⚠️ Mensajes de alerta */
+.alert {
+    text-align: center;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 15px;
+    animation: fadeIn 0.4s ease;
+    border-left: 6px solid transparent;
+}
+
+    .alert.success {
+        background-color: #e6f9ec;
+        color: #0a5d1c;
+        border-color: #28a745;
+    }
+
+    .alert.error {
+        background-color: #ffe6e6;
+        color: #a10000;
+        border-color: #dc3545;
+    }
+
+/* ✨ Animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 📱 Responsivo */
+@media (max-width: 600px) {
+    .formulario-container {
+        padding: 25px;
+    }
+
+    .gestion-title {
+        font-size: 22px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .btn-volver {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}

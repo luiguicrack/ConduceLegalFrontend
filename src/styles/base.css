@@ -1,0 +1,148 @@
+:root {
+    --blue: #1976d2;
+    --blue-dark: #1976d2;
+    --bg: #f4f7fb;
+    --card-bg: #ffffff;
+    --muted: #6c757d;
+}
+
+.base {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 28px;
+    background: var(--blue);
+    color: white;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+}
+
+.header-left .logo {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* User info */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.user-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: white;
+}
+
+.logout-link {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.9);
+    font-size: 0.85rem;
+    cursor: pointer;
+    padding: 0;
+}
+
+    .logout-link:hover {
+        text-decoration: underline;
+    }
+
+/* Main content */
+.main-content {
+    flex: 1;
+    padding: 24px;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    .user-text {
+        display: none;
+    }
+
+    .header {
+        padding: 12px 14px;
+    }
+}
+
+.logo-image {
+    width: 100px; /* ajusta el tamaño a tu gusto */
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.25s ease, filter 0.3s ease;
+}
+
+    .logo-image:hover {
+        transform: scale(1.05);
+        filter: brightness(1.1);
+    }
+
+/* ===== ⚖️ Pie de página ===== */
+.footer {
+    background-color: #002244;
+    color: #dce3ea;
+    text-align: center;
+    padding: 18px 15px;
+    border-top: 3px solid #00509e;
+    font-size: 14px;
+}
+
+    .footer .brand {
+        color: #ffcc00;
+        font-weight: 600;
+    }
+
+.footer-links {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+    .footer-links a {
+        color: #dce3ea;
+        text-decoration: none;
+        font-size: 13px;
+        transition: color 0.2s ease;
+    }
+
+        .footer-links a:hover {
+            color: #ffcc00;
+        }
